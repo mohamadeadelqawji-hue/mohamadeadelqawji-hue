@@ -29,7 +29,7 @@ Specialized in **Deep Learning**, **Object Detection**, **Image Segmentation**, 
 #### 👤 Face Recognition Pipeline  
 - Developed a high‑speed face recognition system running at **15+ FPS** on edge devices.  
 - Reduced **False Acceptance Rate (FAR)** to **0.01%** using advanced preprocessing and lighting normalization.  
-- **Tech**: Python, OpenCV, Deep Learning, FastAPI  
+- **Tech**: Python, Numpy, Deep Learning, FastAPI  
 
 ---
 
